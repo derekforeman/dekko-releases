@@ -20,8 +20,8 @@ A fast, native Mac reader for the Markdown that agents write: plans, reports, sp
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/review-dark.png">
-  <img src="images/review-light.png" alt="A plan in Dekko: changed words are highlighted, a removed item is marked, Keep and Undo sit beside a changed block, and review comments show in the margin.">
+  <source media="(prefers-color-scheme: dark)" srcset="images/hero-dark.png">
+  <img src="images/hero-light.png" alt="Dekko showing an agent's plan: changed blocks and words are highlighted, review comments from Cameron, Sloane and Rooney sit in the margin, with a checklist at 5 of 9 done, a Mermaid diagram, Swift code, a formula, a table and the outline.">
 </picture>
 
 ## Why Dekko
@@ -39,7 +39,14 @@ file as it was.
 Point at a changed block and choose **Keep** or **Undo**, like reviewing a pull request, but on the
 rendered page and without git. Undo puts the old text back into the file; ⌘Z brings it back again.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/review-dark.png">
+  <img src="images/review-light.png" alt="Keep and Undo beside a changed block, a removed item marked with a red line, and review comments in the margin.">
+</picture>
+
 ### 💬 Answer in the file
+<img align="right" width="300" src="images/comment-open-dark.png" alt="In a narrow window, comments show as small bubbles; clicking one shows the whole comment with Delete Comment.">
+
 Select text and press ⇧⌘K to leave a review comment. Dekko writes it into the file as
 `<!-- review Derek: … -->`, so the agent reads it on its next run, and shows it as a note in the
 margin. **Copy for Prompt** (⇧⌘C) copies a passage with its place, `docs/plan.md:40-52`, ready to paste.
@@ -48,10 +55,7 @@ margin. **Copy for Prompt** (⇧⌘C) copies a passage with its place, `docs/pla
 Click a `- [ ]` box on the page to tick it. A progress bar shows "31 of 72 done", and the outline
 counts each section.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/plan-dark.png">
-  <img src="images/plan-light.png" alt="A plan in Dekko with a ticked checklist, a Mermaid flowchart, coloured Swift code, a math formula and a table.">
-</picture>
+<br clear="right">
 
 ### 🎨 Everything renders, natively
 GitHub-flavoured Markdown, code colouring for over 190 languages, Mermaid diagrams, LaTeX math and
@@ -105,5 +109,5 @@ address, as any website does.)
 Found a bug or have an idea? [Open an issue](https://github.com/derekforeman/dekko-releases/issues).
 
 <sub>This repository holds the released builds and the update feed (`appcast.xml`, served at
-https://derekforeman.github.io/dekko-releases/appcast.xml). The screenshots are Dekko's own
-renderer.</sub>
+https://derekforeman.github.io/dekko-releases/appcast.xml). The screenshots show the demo page
+*Operation: Day Off*.</sub>
