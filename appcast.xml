@@ -3,6 +3,21 @@
     <channel>
         <title>Dekko</title>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Fri, 18 Dec 2026 23:49:09 -0500</pubDate>
+            <link>https://github.com/derekforeman/dekko-releases/releases</link>
+            <sparkle:version>213</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Dekko 0.2.2
+
+- fix(screenshot-demo): use a new folder each run
+- fix(changes): removals inside code blocks and tables get a gap of their own
+]]></description>
+            <enclosure url="https://github.com/derekforeman/dekko-releases/releases/download/v0.2.2/Dekko-0.2.2.zip" length="25308669" type="application/octet-stream" sparkle:edSignature="DSWY7tgHgdkN+IB8rFccE52y/lZGIa3Id8xPtDq60gN+pxbn3ymgWXPMy1DGJmS0Hp2bVKKcolv4dw4FhroyCg=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Fri, 18 Dec 2026 21:23:32 -0500</pubDate>
             <link>https://github.com/derekforeman/dekko-releases/releases</link>
